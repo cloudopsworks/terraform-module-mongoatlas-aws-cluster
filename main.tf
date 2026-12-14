@@ -8,7 +8,7 @@
 #
 
 module "cluster" {
-  source = "git::https://github.com/cloudopsworks/terraform-module-mongoatlas-cluster.git?ref=v1.2.8"
+  source = "git::https://github.com/cloudopsworks/terraform-module-mongoatlas-cluster.git?ref=v1.2.9"
 
   is_hub         = var.is_hub
   spoke_def      = var.spoke_def
@@ -18,7 +18,7 @@ module "cluster" {
   name           = var.name
   project_id     = var.project_id
   project_name   = var.project_name
-  region         = data.aws_region.current.id
+  region         = data.aws_region.current.region
   cloud_provider = "AWS"
   settings       = var.settings
 }
